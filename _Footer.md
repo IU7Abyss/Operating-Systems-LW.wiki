@@ -1,0 +1,1 @@
+W. Richard Stevens, Stephen A. Rago - Advanced Programming in the UNIX Environment, 3rd Edition (2013)
